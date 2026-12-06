@@ -49,6 +49,8 @@ Passionate web developer focused on building digital solutions with real-world i
 
 ## 📫 Get in Touch
 
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandro-ceron-bacares/)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://alejandrocerondev.com/)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:alejandroceron.itoeste@gmail.com)
 
 ---
